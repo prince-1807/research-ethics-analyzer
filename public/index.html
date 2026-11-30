@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Ethics Analyzer</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation">☰ Menu</button>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <h2>🛡️ Ethics Analyzer</h2>
+        <p class="caption">Research Ethics Screening System</p>
+      </div>
+
+      <hr class="divider" />
+
+      <div class="nav-section">
+        <div class="nav-label">NAVIGATION</div>
+        <nav class="nav-list" role="tablist" aria-label="Primary navigation">
+          <button class="nav-item active" data-page="dashboard">
+            <span class="nav-radio"></span>
+            <span>🏠 Dashboard</span>
+          </button>
+          <button class="nav-item" data-page="analysis">
+            <span class="nav-radio"></span>
+            <span>🔍 Risk Analysis</span>
+          </button>
+          <button class="nav-item" data-page="checklist">
+            <span class="nav-radio"></span>
+            <span>📋 Ethics Checklist</span>
+          </button>
+          <button class="nav-item" data-page="history">
+            <span class="nav-radio"></span>
+            <span>📊 Reports &amp; History</span>
+          </button>
+        </nav>
+      </div>
+
+      <hr class="divider" />
+
+      <div class="sidebar-info">
+        <h3>System Information</h3>
+        <p class="caption">Version 2.0</p>
+        <p class="caption">Rule-based NLP Engine</p>
+        <p class="caption">Preliminary ethics screening</p>
+      </div>
+
+      <hr class="divider" />
+
+      <p class="caption">Made with Python + FastAPI + Vercel</p>
+    </aside>
+
+    <main class="main-content">
+      <div id="page-container" class="block-container"></div>
+
+      <hr class="divider" />
+      <footer class="disclaimer-footer">
+        🛡️ Research Ethics Analyzer | Version 2.0 | Preliminary screening only.
+        This tool does not replace formal review by a qualified Research Ethics Committee.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
