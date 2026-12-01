@@ -38,7 +38,7 @@ function saveJson(key, value) {
   try {
     localStorage.setItem(key, JSON.stringify(value));
   } catch {
-    // Ignore storage quota errors
+   
   }
 }
 
@@ -718,9 +718,7 @@ function renderHistory(container) {
   });
 }
 
-/* =====================================================
-   ROUTER & BOOTSTRAP
-   ===================================================== */
+
 
 function render() {
   destroyChart("dashboard");
